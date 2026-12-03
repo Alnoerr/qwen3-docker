@@ -1,5 +1,5 @@
 
-name: Publish Qwen3 8B
+name: Publish Qwen3 4B
 
 on:
   workflow_dispatch:
@@ -32,4 +32,4 @@ jobs:
           context: .
           file: ./Dockerfile
           push: true
-          tags: ghcr.io/mawqert/qwen3:8b
+          tags: ghcr.io/Alnoerr/qwen3:4b-instruct
