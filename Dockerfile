@@ -8,7 +8,7 @@ RUN set -eu; \
       kill -0 "$pid" 2>/dev/null || exit 1; \
       sleep 1; \
     done; \
-    ollama pull qwen3:8b
+    ollama pull qwen3:4b-instruct-2507-q4_K_M
 
 EXPOSE 11434
 
